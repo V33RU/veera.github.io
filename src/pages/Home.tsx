@@ -69,17 +69,14 @@ const Home = () => {
               </p>
               <div className="text-muted-foreground text-sm max-w-3xl space-y-3 leading-relaxed">
                 <p>
-                  I'm Veerababu P, well known as <span className="text-primary">Mr-IoT</span>, a Security Researcher and the founder of the <span className="text-primary">IoTSRG</span> community,
-                  an active platform I've nurtured since 2017 to foster innovation in IoT security.
-                  I'm passionate about transforming complex hardware security knowledge into accessible
-                  open-source resources, and I've built specialized tools and an IoT pentesting OS along the way.
+                  I'm Veerababu P, well known as <span className="text-primary">Mr-IoT</span>, a Security Researcher and founder of the <span className="text-primary">IoTSRG</span> community,
+                  which I started in 2017 to make IoT security knowledge open and practical.
+                  I build open-source tools and an IoT pentesting OS focused on hardware and protocol-level attacks.
                 </p>
                 <p>
-                  As a <span className="text-primary">Black Hat Arsenal speaker</span> and frequent trainer,
-                  I've delivered keynote sessions, workshops, and villages at prominent conferences such as
-                  Blackhat-India, BSides Bangalore, BSides Dehradun, cocon, VulnCon, CraCCon, and Null/OWASP. My research primarily targets emerging attack surfaces,
-                  hardware microprobing, and protocol fuzzing. When I'm not hunting for vulnerabilities,
-                  I'm coding new automation frameworks.
+                  I've presented tools at <span className="text-primary">Black Hat Arsenal</span> and run workshops, talks, keynote and security villages at
+                  Black Hat India, BSides Bangalore, BSides Dehradun, c0c0n, VulnCon, CraCCon and Null/OWASP.
+                  My research focuses on hardware microprobing, protocol fuzzing and emerging attack surfaces in embedded systems.
                 </p>
               </div>
             </motion.div>
